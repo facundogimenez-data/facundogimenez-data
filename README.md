@@ -20,7 +20,7 @@
 ```yaml
 name: Facundo Gimenez
 location: Barcelona, Spain
-current_role: Data Analyst & BI Specialist
+current_role: Data Analyst & Automations developer
 background: +5 years in Supply Chain
 focus: Turning operational complexity into actionable insights
 industries: Logistics, Finance, Operations, E-commerce
@@ -28,7 +28,7 @@ industries: Logistics, Finance, Operations, E-commerce
 
 - 📊 I build **data models** that detect margin leaks and forecast operational bottlenecks
 - 🚚 I understand the lifecycle of a shipment — from warehouse floor to final invoice
-- 🛠️ Currently working with **Power BI, SQL, Python & n8n** to automate decision-making
+- 🛠️ Currently working with **Power BI, SQL, Python & n8n + Claude Code ** to automate decision-making
 - 📫 Reach me at **facundogimenez.data@gmail.com**
 
 ---
